@@ -76,7 +76,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
 
 <main class="wrap">
   <section class="kpis">
-    <div class="card win"><div class="lbl">累計中獎人數（11/30 起）</div><div class="big"><span id="k-twinners">—</span><small>人</small></div><div class="sub">共中出 <b id="k-twins">—</b> 份｜<b id="k-tpart">—</b> 人參加過抽獎</div></div>
+    <div class="card win"><div class="lbl">累計中獎（11/30 起）</div><div class="big"><span id="k-twins">—</span><small>份</small></div><div class="sub">中獎 <b id="k-twinners">—</b> 人<span id="k-twnote"></span>｜<b id="k-tpart">—</b> 人參加過抽獎</div></div>
     <div class="card"><div class="lbl">最新一天序號輸入</div><div class="big"><span id="k-today">—</span><small>組</small></div><div class="sub">前一天 <b id="k-yday">—</b> 組</div></div>
     <div class="card"><div class="lbl">近 7 日平均</div><div class="big"><span id="k-avg">—</span><small>組／天</small></div><div class="sub">目標每天 50 組，撐到 6/10</div></div>
     <div class="card"><div class="lbl">已使用序號（累計）</div><div class="big"><span id="k-used">—</span><small>組</small></div><div class="sub">共 <b id="k-total">—</b> 組｜<b id="k-users">—</b> 人使用</div></div>
@@ -142,6 +142,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     $('k-twinners').textContent = fmt(s.total_winners);
     $('k-twins').textContent = fmt(s.total_wins);
     $('k-tpart').textContent = fmt(s.total_participants);
+    $('k-twnote').textContent = (s.total_winners || 0) < (s.total_wins || 0) ? '（有人中不只 1 次）' : '';
     $('k-remain').textContent = fmt(d.prizes.reduce((a, p) => a + (p.remaining || 0), 0));
     $('k-won').textContent = fmt(s.total_wins);
     $('prizes').innerHTML = d.prizes.map((p) => {
