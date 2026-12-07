@@ -1,0 +1,123 @@
+{
+ "summary": {
+  "snapshot_at": "2026-12-06T17:38:00+08:00",
+  "total_serials": 18000,
+  "used": 18,
+  "users": 3,
+  "total_draws": 18,
+  "total_wins": 2
+ },
+ "daily": [
+  {
+   "date": "2026-11-30",
+   "serial_inputs": 2,
+   "draws": 2,
+   "participants": 2,
+   "wins": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  },
+  {
+   "date": "2026-12-01",
+   "serial_inputs": 0,
+   "draws": 0,
+   "participants": 0,
+   "wins": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  },
+  {
+   "date": "2026-12-02",
+   "serial_inputs": 9,
+   "draws": 9,
+   "participants": 2,
+   "wins": 1,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 1
+  },
+  {
+   "date": "2026-12-03",
+   "serial_inputs": 0,
+   "draws": 0,
+   "participants": 0,
+   "wins": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  },
+  {
+   "date": "2026-12-04",
+   "serial_inputs": 7,
+   "draws": 7,
+   "participants": 1,
+   "wins": 1,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 1
+  },
+  {
+   "date": "2026-12-05",
+   "serial_inputs": 0,
+   "draws": 0,
+   "participants": 0,
+   "wins": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  },
+  {
+   "date": "2026-12-06",
+   "serial_inputs": 0,
+   "draws": 0,
+   "participants": 0,
+   "wins": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  }
+ ],
+ "prizes": [
+  {
+   "prize": "LINE POINTS 150點",
+   "purchased": 40,
+   "won": 0,
+   "remaining": 40,
+   "probability": 0.004,
+   "botbonnie_total": 40
+  },
+  {
+   "prize": "LINE POINTS 100點",
+   "purchased": 80,
+   "won": 0,
+   "remaining": 80,
+   "probability": 0.009,
+   "botbonnie_total": 80
+  },
+  {
+   "prize": "LINE POINTS 80點",
+   "purchased": 100,
+   "won": 0,
+   "remaining": 100,
+   "probability": 0.011,
+   "botbonnie_total": 100
+  },
+  {
+   "prize": "LINE POINTS 50點",
+   "purchased": 380,
+   "won": 2,
+   "remaining": 378,
+   "probability": 0.042,
+   "botbonnie_total": 380
+  }
+ ]
+}
