@@ -1,6 +1,6 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-06T17:38:00+08:00",
+  "snapshot_at": "2026-12-07T17:39:01+08:00",
   "total_serials": 18000,
   "used": 18,
   "users": 3,
@@ -84,6 +84,18 @@
   },
   {
    "date": "2026-12-06",
+   "serial_inputs": 0,
+   "draws": 0,
+   "participants": 0,
+   "wins": 0,
+   "winners": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  },
+  {
+   "date": "2026-12-07",
    "serial_inputs": 0,
    "draws": 0,
    "participants": 0,
