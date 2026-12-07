@@ -135,21 +135,40 @@
    "prize": "LINE POINTS 50點",
    "name": "姵＊＊",
    "user": "U6d93＊＊e052",
-   "phase": "上線前測試"
+   "phase": "活動期間"
   },
   {
    "drawn_at": "2026-12-02 11:26",
    "prize": "LINE POINTS 50點",
    "name": "姵＊＊",
    "user": "U6d93＊＊e052",
-   "phase": "上線前測試"
+   "phase": "活動期間"
   }
  ],
- "entrants": [],
+ "entrants": [
+  {
+   "name": "姵＊＊",
+   "user": "U6d93＊＊e052",
+   "entries": 16,
+   "last_entry": "2026-12-04 14:00"
+  },
+  {
+   "name": "N＊＊",
+   "user": "U4887＊＊ba28",
+   "entries": 1,
+   "last_entry": "2026-12-02 12:53"
+  },
+  {
+   "name": "D＊＊",
+   "user": "U80eb＊＊ae71",
+   "entries": 1,
+   "last_entry": "2026-11-30 15:38"
+  }
+ ],
  "switch": {
-  "eligible_entries": 0,
-  "eligible_people": 0,
-  "pre_launch_entries": 18,
+  "eligible_entries": 18,
+  "eligible_people": 3,
+  "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
  }
