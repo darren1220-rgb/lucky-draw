@@ -46,6 +46,9 @@ h2{font-size:19px;font-weight:700;margin:0}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font-size:13px;fill:var(--mute)}
 .fig .val{fill:var(--ink);font-weight:700}
+.legend .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 0;vertical-align:0}
+.legend .sw+.sw,.legend .sw:nth-of-type(2){margin-left:12px}
+.fig .val.g{fill:#9a7424}
 .tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;padding:5px 10px;font-size:13px;white-space:nowrap}
 .prizes{display:grid;gap:16px;margin-top:14px}
 .p{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline}
@@ -85,8 +88,8 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
 
   <section class="row">
     <div class="card">
-      <h2>每日序號輸入組數</h2>
-      <div class="lbl">虛線是每天 50 組的目標</div>
+      <h2>每日序號輸入與中獎</h2>
+      <div class="lbl legend"><span class="sw" style="background:#d71920"></span>序號輸入（組）<span class="sw" style="background:#c9a24e"></span>中獎（份）｜虛線是每天 50 組的目標</div>
       <div class="fig" id="chart"></div>
     </div>
     <div class="card">
@@ -163,7 +166,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
   function draw() {
     const el = $('chart');
     if (!D) return;
-    const rows = D.daily.map((r) => ({d: r.date, v: r.serial_inputs || 0}));
+    const rows = D.daily.map((r) => ({d: r.date, v: r.serial_inputs || 0, w: r.wins || 0}));
     const W = el.clientWidth, H = el.clientHeight, m = {t: 20, r: 30, b: 28, l: 34};
     const max = Math.max(GOAL * 1.15, ...rows.map((r) => r.v));
     const step = Math.pow(10, Math.floor(Math.log10(max / 4)));
@@ -172,14 +175,16 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     const y = (v) => m.t + (H - m.t - m.b) * (1 - v / top);
     const n = rows.length, bw = (W - m.l - m.r) / Math.max(n, 1), gap = Math.min(bw * 0.28, 14);
     const every = Math.ceil(n / Math.max(2, Math.floor((W - m.l - m.r) / 46)));
-    let svg = `<svg role="img" aria-label="每日序號輸入組數長條圖，含每天 50 組目標線" viewBox="0 0 ${W} ${H}">`;
+    let svg = `<svg role="img" aria-label="每日序號輸入組數與中獎份數長條圖，含每天 50 組目標線" viewBox="0 0 ${W} ${H}">`;
     for (let v = 0; v <= top + 1e-9; v += tickStep) {
       svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
     }
     rows.forEach((r, i) => {
-      const x = m.l + i * bw + gap / 2, w = bw - gap;
-      svg += `<rect x="${x}" y="${y(r.v)}" width="${w}" height="${y(0) - y(r.v)}" rx="3" fill="#d71920"/>`;
-      if (r.v > 0) svg += `<text class="val" x="${x + w / 2}" y="${y(r.v) - 5}" text-anchor="middle">${r.v}</text>`;
+      const x = m.l + i * bw + gap / 2, w = bw - gap, hw = w / 2, x2 = x + hw;
+      svg += `<rect x="${x}" y="${y(r.v)}" width="${hw - 1}" height="${y(0) - y(r.v)}" rx="2" fill="#d71920"/>`;
+      svg += `<rect x="${x2}" y="${y(r.w)}" width="${hw - 1}" height="${y(0) - y(r.w)}" rx="2" fill="#c9a24e"/>`;
+      if (r.v > 0) svg += `<text class="val" x="${x + hw / 2}" y="${y(r.v) - 5}" text-anchor="middle">${r.v}</text>`;
+      if (r.w > 0) svg += `<text class="val g" x="${x2 + hw / 2}" y="${y(r.w) - 5}" text-anchor="middle">${r.w}</text>`;
       if (i % every === 0) svg += `<text x="${x + w / 2}" y="${H - 8}" text-anchor="middle">${md(r.d)}</text>`;
       svg += `<rect class="hit" data-i="${i}" x="${m.l + i * bw}" y="${m.t}" width="${bw}" height="${H - m.t - m.b}" fill="transparent"/>`;
     });
@@ -189,7 +194,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     el.querySelectorAll('.hit').forEach((h) => {
       h.addEventListener('pointerenter', () => {
         const r = rows[+h.dataset.i];
-        tip.hidden = false; tip.textContent = `${md(r.d)}　輸入 ${r.v} 組`;
+        tip.hidden = false; tip.textContent = `${md(r.d)}　輸入 ${r.v} 組｜中獎 ${r.w} 份`;
         const cx = +h.getAttribute('x') + bw / 2, tw = tip.offsetWidth;
         tip.style.left = `${Math.min(Math.max(0, cx - tw / 2), W - tw)}px`;
         tip.style.top = `${Math.max(0, y(r.v) - 40)}px`;
