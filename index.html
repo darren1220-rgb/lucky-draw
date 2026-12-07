@@ -8,12 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: 每天快速看的活動戰況
-   IDEA 沿用 LINE 圖文選單「LUCKY DRAW 羊年限定 雙重好禮」的紅黑漸層與金色
-   PICTURE 每日序號輸入長條圖，畫出每天 50 組的目標線
-   COLOUR 頂部紅黑漸層、金色字；內容白底、黑珍珠紅 #d71920 主色、金色 #c9a24e 輔色
-   TYPE Noto Sans TC 900 大字 + 400 內文
-   LAYOUT 頂部漸層帶放標題與結論；下方數字卡一排；圖表與獎項並排，手機改直排 */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0f0f);--ink:light-dark(#111312,#eef1ef);--mute:light-dark(#5d6461,#9aa39f);--line:light-dark(#e3e7e5,#2a2e2c);--panel:light-dark(#f6f8f7,#161918);--red:#d71920;--red-soft:light-dark(#fbe3e2,#3d1414);--gold:#d8b76a;--bandink:#ffffff;--warn:light-dark(#c2410c,#fb923c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -29,8 +23,16 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-
 .take{font-size:clamp(18px,2vw,21px);margin:18px 0 0;max-width:60ch}
 .take b{color:var(--gold);font-weight:900}
 main{padding-block:26px 40px;display:grid;gap:18px}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card.win{background:linear-gradient(135deg,#c8102e,#7a0b18);border-color:transparent;color:#fff}
+.card.win .lbl,.card.win .big small,.card.win .sub{color:#f6d9dc}
+.card.win .sub b,.card.win .big{color:#fff}
+.card.win .big span{color:var(--gold)}
+@media(max-width:640px){.card.win{grid-column:1/-1}}
+.sub .hot{color:var(--red);font-weight:900}
+td.hot{color:var(--red);font-weight:900}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
 .lbl{color:var(--mute);font-size:14px}
 .big{font-weight:900;font-size:clamp(30px,3.6vw,42px);line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap;margin-top:4px}
@@ -74,10 +76,11 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
 
 <main class="wrap">
   <section class="kpis">
+    <div class="card win"><div class="lbl">累計中獎人數（11/30 起）</div><div class="big"><span id="k-twinners">—</span><small>人</small></div><div class="sub">共中出 <b id="k-twins">—</b> 份｜<b id="k-tpart">—</b> 人參加過抽獎</div></div>
     <div class="card"><div class="lbl">最新一天序號輸入</div><div class="big"><span id="k-today">—</span><small>組</small></div><div class="sub">前一天 <b id="k-yday">—</b> 組</div></div>
     <div class="card"><div class="lbl">近 7 日平均</div><div class="big"><span id="k-avg">—</span><small>組／天</small></div><div class="sub">目標每天 50 組，撐到 6/10</div></div>
     <div class="card"><div class="lbl">已使用序號（累計）</div><div class="big"><span id="k-used">—</span><small>組</small></div><div class="sub">共 <b id="k-total">—</b> 組｜<b id="k-users">—</b> 人使用</div></div>
-    <div class="card"><div class="lbl">最新一天抽獎</div><div class="big"><span id="k-draws">—</span><small>次</small></div><div class="sub"><b id="k-people">—</b> 人參加｜中獎 <b id="k-wins">—</b> 份</div></div>
+    <div class="card"><div class="lbl">最新一天抽獎</div><div class="big"><span id="k-draws">—</span><small>次</small></div><div class="sub"><b id="k-people">—</b> 人參加｜中獎 <b id="k-winners" class="hot">—</b> 人 <b id="k-wins" class="hot">—</b> 份</div></div>
   </section>
 
   <section class="row">
@@ -96,7 +99,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
   <section class="card">
     <h2>每日明細</h2>
     <div class="scroll"><table>
-      <thead><tr><th>日期</th><th>序號輸入</th><th>抽獎次數</th><th>參加人數</th><th>中獎份數</th><th>150點</th><th>100點</th><th>80點</th><th>50點</th></tr></thead>
+      <thead><tr><th>日期</th><th>序號輸入</th><th>抽獎次數</th><th>參加人數</th><th>中獎人數</th><th>中獎份數</th><th>150點</th><th>100點</th><th>80點</th><th>50點</th></tr></thead>
       <tbody id="rows"></tbody>
     </table></div>
   </section>
@@ -121,7 +124,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     const avg = Math.round(rows.slice(-8, -1).reduce((a, r) => a + (r.serial_inputs || 0), 0) / 7 * 10) / 10;
     $('meta').textContent = `資料截至 ${snap(s.snapshot_at)}（台北時間）｜黑珍珠香水亮光蠟 33 週年｜活動 2026/12/10–2027/6/10`;
     const t = $('take');
-    t.innerHTML = avg > GOAL
+        t.innerHTML = avg > GOAL
       ? `近 7 日平均每天輸入 <b>${avg}</b> 組，高於 50 組目標，可考慮調低中獎機率。`
       : avg >= GOAL * 0.6
         ? `近 7 日平均每天輸入 <b>${avg}</b> 組，接近 50 組目標，中獎機率維持即可。`
@@ -135,6 +138,10 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     $('k-draws').textContent = fmt(last.draws);
     $('k-people').textContent = fmt(last.participants);
     $('k-wins').textContent = fmt(last.wins);
+    $('k-winners').textContent = fmt(last.winners);
+    $('k-twinners').textContent = fmt(s.total_winners);
+    $('k-twins').textContent = fmt(s.total_wins);
+    $('k-tpart').textContent = fmt(s.total_participants);
     $('k-remain').textContent = fmt(d.prizes.reduce((a, p) => a + (p.remaining || 0), 0));
     $('k-won').textContent = fmt(s.total_wins);
     $('prizes').innerHTML = d.prizes.map((p) => {
@@ -147,7 +154,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     }).join('');
     $('rows').innerHTML = [...rows].reverse().map((r) => {
       const z = !r.serial_inputs && !r.draws;
-      return `<tr class="${z ? 'zero' : ''}"><td>${esc(md(r.date))}</td>${['serial_inputs','draws','participants','wins','lp150','lp100','lp80','lp50'].map((k) => `<td>${fmt(r[k])}</td>`).join('')}</tr>`;
+      return `<tr class="${z ? 'zero' : ''}"><td>${esc(md(r.date))}</td>${['serial_inputs','draws','participants','winners','wins','lp150','lp100','lp80','lp50'].map((k) => `<td class="${['winners','wins','lp150','lp100','lp80','lp50'].includes(k) && r[k] > 0 ? 'hot' : ''}">${fmt(r[k])}</td>`).join('')}</tr>`;
     }).join('');
     draw();
   }
@@ -190,7 +197,7 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
     });
   }
 
-  try { const s0 = JSON.parse($('seed').textContent); if (s0 && s0.summary) render(s0); } catch (e) {}
+  try { render(JSON.parse($('seed').textContent)); } catch (e) {}
   fetch('data.json?t=' + Date.now()).then((r) => r.ok ? r.json() : null).then((d) => { if (d && d.summary) render(d); }).catch(() => {});
   const ro = new ResizeObserver(() => draw()); ro.observe($('chart'));
 }
