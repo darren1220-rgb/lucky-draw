@@ -66,6 +66,16 @@ th:first-child,td:first-child{text-align:left}
 th{color:var(--mute);font-weight:500;font-size:13px}
 tr.zero td{color:var(--mute)}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:860px){.row2{grid-template-columns:minmax(0,1fr)}}
+.lstbox{max-height:420px;overflow:auto;margin-top:10px}
+.lst th,.lst td{text-align:left}
+.lst td.n{text-align:right}
+.tag{display:inline-block;font-size:12px;padding:1px 6px;border-radius:4px;background:var(--line);color:var(--mute)}
+.tag.on{background:var(--red-soft);color:var(--red)}
+.swstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.swstats .big{font-size:clamp(26px,3vw,34px)}
+.empty{color:var(--mute);padding:14px 4px}
 footer{color:var(--mute);font-size:13px;padding-bottom:32px}
 </style>
 </head>
@@ -106,8 +116,32 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
       <tbody id="rows"></tbody>
     </table></div>
   </section>
+  <section class="row2">
+    <div class="card" id="winners">
+      <h2>中獎名單</h2>
+      <div class="lbl">11/30 起｜暱稱與 LINE ID 以＊＊遮蔽</div>
+      <div class="lstbox"><table class="lst">
+        <thead><tr><th>抽獎時間</th><th>LINE POINTS</th><th>暱稱</th><th>LINE ID</th><th>備註</th></tr></thead>
+        <tbody id="wrows"></tbody>
+      </table></div>
+    </div>
+    <div class="card" id="switch">
+      <h2>第二重 Nintendo Switch 抽獎資格</h2>
+      <div class="lbl">每組有效序號算 1 次機會，沒抽到累積到下月｜每月 10 日 FB 直播抽出，共 6 台</div>
+      <div class="swstats">
+        <div><div class="lbl">符合資格序號</div><div class="big"><span id="s-entries">—</span><small>組</small></div></div>
+        <div><div class="lbl">符合資格人數</div><div class="big"><span id="s-people">—</span><small>人</small></div></div>
+        <div><div class="lbl">下次抽獎</div><div class="big"><span id="s-next">—</span></div></div>
+      </div>
+      <div class="sub" id="s-pre"></div>
+      <div class="lstbox"><table class="lst">
+        <thead><tr><th>暱稱</th><th>LINE ID</th><th style="text-align:right">序號數</th><th>最後輸入</th></tr></thead>
+        <tbody id="erows"></tbody>
+      </table></div>
+    </div>
+  </section>
 </main>
-<footer class="wrap">黑珍珠 BlackPearl｜買 1 瓶抽 2 次：LINE POINTS 即時抽＋每月 Nintendo Switch 抽獎。<br>資料來源：BotBonnie 序號驗證與轉盤抽獎報表，每日 17:37 自動備份後彙整。只顯示彙總數字，不含任何個人資料。</footer>
+<footer class="wrap">黑珍珠 BlackPearl｜買 1 瓶抽 2 次：LINE POINTS 即時抽＋每月 Nintendo Switch 抽獎。<br>資料來源：BotBonnie 序號驗證與轉盤抽獎報表，每日 17:37 自動備份後彙整。名單的暱稱與 LINE ID 皆以＊＊遮蔽，不公開完整個人資料。</footer>
 
 <script id="seed" type="application/json">{}</script>
 <script>
@@ -160,6 +194,13 @@ footer{color:var(--mute);font-size:13px;padding-bottom:32px}
       const z = !r.serial_inputs && !r.draws;
       return `<tr class="${z ? 'zero' : ''}"><td>${esc(md(r.date))}</td>${['serial_inputs','draws','participants','winners','wins','lp150','lp100','lp80','lp50'].map((k) => `<td class="${['winners','wins','lp150','lp100','lp80','lp50'].includes(k) && r[k] > 0 ? 'hot' : ''}">${fmt(r[k])}</td>`).join('')}</tr>`;
     }).join('');
+    const W2 = d.winners || [], E2 = d.entrants || [], S2 = d.switch || {};
+    $('wrows').innerHTML = W2.length ? W2.map((r) => `<tr><td>${esc(md(String(r.drawn_at).slice(0, 10)) + ' ' + String(r.drawn_at).slice(11))}</td><td>${esc(String(r.prize).replace('LINE POINTS ', ''))}</td><td>${esc(r.name)}</td><td>${esc(r.user)}</td><td><span class="tag ${r.phase === '活動期間' ? 'on' : ''}">${esc(r.phase)}</span></td></tr>`).join('') : '<tr><td colspan="5" class="empty">目前還沒有人中獎</td></tr>';
+    $('s-entries').textContent = fmt(S2.eligible_entries);
+    $('s-people').textContent = fmt(S2.eligible_people);
+    $('s-next').textContent = S2.next_draw ? md(S2.next_draw) : '—';
+    $('s-pre').textContent = S2.pre_launch_entries ? `12/10 活動開始前輸入的 ${fmt(S2.pre_launch_entries)} 組為上線前測試，不列入 Switch 抽獎。` : '';
+    $('erows').innerHTML = E2.length ? E2.map((r) => `<tr><td>${esc(r.name)}</td><td>${esc(r.user)}</td><td class="n">${fmt(r.entries)}</td><td>${esc(r.last_entry)}</td></tr>`).join('') : '<tr><td colspan="4" class="empty">12/10 活動開始後，輸入序號的人會列在這裡</td></tr>';
     draw();
   }
 
