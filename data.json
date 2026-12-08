@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-07T17:39:01+08:00",
+  "snapshot_at": "2026-12-08T17:39:00+08:00",
   "total_serials": 18000,
-  "used": 18,
-  "users": 3,
-  "total_draws": 18,
+  "used": 20,
+  "users": 4,
+  "total_draws": 20,
   "total_wins": 2,
   "total_winners": 1,
-  "total_participants": 3
+  "total_participants": 4
  },
  "daily": [
   {
@@ -105,6 +105,18 @@
    "lp100": 0,
    "lp80": 0,
    "lp50": 0
+  },
+  {
+   "date": "2026-12-08",
+   "serial_inputs": 2,
+   "draws": 2,
+   "participants": 1,
+   "wins": 0,
+   "winners": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
   }
  ],
  "prizes": [
@@ -159,6 +171,12 @@
  ],
  "entrants": [
   {
+   "name": "莊＊＊",
+   "user": "Uff38＊＊5b7f",
+   "entries": 2,
+   "last_entry": "2026-12-08 17:37"
+  },
+  {
    "name": "姵＊＊",
    "user": "U6d93＊＊e052",
    "entries": 16,
@@ -178,8 +196,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 18,
-  "eligible_people": 3,
+  "eligible_entries": 20,
+  "eligible_people": 4,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
