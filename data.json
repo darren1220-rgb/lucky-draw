@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-09T17:38:33+08:00",
+  "snapshot_at": "2026-12-10T14:32:00+08:00",
   "total_serials": 18000,
-  "used": 43,
-  "users": 6,
-  "total_draws": 43,
-  "total_wins": 2,
-  "total_winners": 1,
-  "total_participants": 6
+  "used": 73,
+  "users": 11,
+  "total_draws": 73,
+  "total_wins": 3,
+  "total_winners": 2,
+  "total_participants": 11
  },
  "daily": [
   {
@@ -120,13 +120,25 @@
   },
   {
    "date": "2026-12-09",
-   "serial_inputs": 2,
-   "draws": 2,
-   "participants": 2,
+   "serial_inputs": 26,
+   "draws": 26,
+   "participants": 3,
    "wins": 0,
    "winners": 0,
    "lp150": 0,
    "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
+  },
+  {
+   "date": "2026-12-10",
+   "serial_inputs": 6,
+   "draws": 6,
+   "participants": 4,
+   "wins": 1,
+   "winners": 1,
+   "lp150": 0,
+   "lp100": 1,
    "lp80": 0,
    "lp50": 0
   }
@@ -143,8 +155,8 @@
   {
    "prize": "LINE POINTS 100點",
    "purchased": 80,
-   "won": 0,
-   "remaining": 80,
+   "won": 1,
+   "remaining": 79,
    "probability": 0.009,
    "botbonnie_total": 80
   },
@@ -167,6 +179,13 @@
  ],
  "winners": [
   {
+   "drawn_at": "2026-12-10 10:41",
+   "prize": "LINE POINTS 100點",
+   "name": "J＊＊",
+   "user": "U260a＊＊8162",
+   "phase": "活動期間"
+  },
+  {
    "drawn_at": "2026-12-04 13:43",
    "prize": "LINE POINTS 50點",
    "name": "姵＊＊",
@@ -182,6 +201,36 @@
   }
  ],
  "entrants": [
+  {
+   "name": "明＊＊",
+   "user": "U20b2＊＊8f91",
+   "entries": 1,
+   "last_entry": "2026-12-10 14:05"
+  },
+  {
+   "name": "千＊＊",
+   "user": "Ubdf9＊＊b2a3",
+   "entries": 2,
+   "last_entry": "2026-12-10 13:50"
+  },
+  {
+   "name": "朱＊＊",
+   "user": "Uab16＊＊5f52",
+   "entries": 1,
+   "last_entry": "2026-12-10 13:33"
+  },
+  {
+   "name": "J＊＊",
+   "user": "U260a＊＊8162",
+   "entries": 2,
+   "last_entry": "2026-12-10 11:18"
+  },
+  {
+   "name": "小＊＊",
+   "user": "Ucf81＊＊b188",
+   "entries": 24,
+   "last_entry": "2026-12-09 17:56"
+  },
   {
    "name": "婉＊＊",
    "user": "Ubb62＊＊b655",
@@ -220,8 +269,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 43,
-  "eligible_people": 6,
+  "eligible_entries": 73,
+  "eligible_people": 11,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
