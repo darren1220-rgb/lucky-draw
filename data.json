@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-10T14:32:00+08:00",
+  "snapshot_at": "2026-12-10T17:39:18+08:00",
   "total_serials": 18000,
-  "used": 73,
-  "users": 11,
-  "total_draws": 73,
-  "total_wins": 3,
-  "total_winners": 2,
-  "total_participants": 11
+  "used": 127,
+  "users": 13,
+  "total_draws": 126,
+  "total_wins": 5,
+  "total_winners": 3,
+  "total_participants": 13
  },
  "daily": [
   {
@@ -132,15 +132,15 @@
   },
   {
    "date": "2026-12-10",
-   "serial_inputs": 6,
-   "draws": 6,
-   "participants": 4,
-   "wins": 1,
-   "winners": 1,
+   "serial_inputs": 60,
+   "draws": 59,
+   "participants": 6,
+   "wins": 3,
+   "winners": 2,
    "lp150": 0,
    "lp100": 1,
    "lp80": 0,
-   "lp50": 0
+   "lp50": 2
   }
  ],
  "prizes": [
@@ -171,13 +171,27 @@
   {
    "prize": "LINE POINTS 50點",
    "purchased": 380,
-   "won": 2,
-   "remaining": 378,
+   "won": 4,
+   "remaining": 376,
    "probability": 0.042,
    "botbonnie_total": 380
   }
  ],
  "winners": [
+  {
+   "drawn_at": "2026-12-10 16:53",
+   "prize": "LINE POINTS 50點",
+   "name": "a＊＊",
+   "user": "U7da6＊＊a707",
+   "phase": "活動期間"
+  },
+  {
+   "drawn_at": "2026-12-10 16:52",
+   "prize": "LINE POINTS 50點",
+   "name": "a＊＊",
+   "user": "U7da6＊＊a707",
+   "phase": "活動期間"
+  },
   {
    "drawn_at": "2026-12-10 10:41",
    "prize": "LINE POINTS 100點",
@@ -202,6 +216,24 @@
  ],
  "entrants": [
   {
+   "name": "朱＊＊",
+   "user": "Uab16＊＊5f52",
+   "entries": 6,
+   "last_entry": "2026-12-10 16:57"
+  },
+  {
+   "name": "a＊＊",
+   "user": "U7da6＊＊a707",
+   "entries": 48,
+   "last_entry": "2026-12-10 16:54"
+  },
+  {
+   "name": "佩＊＊",
+   "user": "Uf513＊＊c67e",
+   "entries": 1,
+   "last_entry": "2026-12-10 15:38"
+  },
+  {
    "name": "明＊＊",
    "user": "U20b2＊＊8f91",
    "entries": 1,
@@ -212,12 +244,6 @@
    "user": "Ubdf9＊＊b2a3",
    "entries": 2,
    "last_entry": "2026-12-10 13:50"
-  },
-  {
-   "name": "朱＊＊",
-   "user": "Uab16＊＊5f52",
-   "entries": 1,
-   "last_entry": "2026-12-10 13:33"
   },
   {
    "name": "J＊＊",
@@ -269,8 +295,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 73,
-  "eligible_people": 11,
+  "eligible_entries": 127,
+  "eligible_people": 13,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
