@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-10T17:39:18+08:00",
+  "snapshot_at": "2026-12-11T17:38:00+08:00",
   "total_serials": 18000,
-  "used": 127,
-  "users": 13,
-  "total_draws": 126,
+  "used": 130,
+  "users": 15,
+  "total_draws": 129,
   "total_wins": 5,
   "total_winners": 3,
-  "total_participants": 13
+  "total_participants": 15
  },
  "daily": [
   {
@@ -132,15 +132,27 @@
   },
   {
    "date": "2026-12-10",
-   "serial_inputs": 60,
-   "draws": 59,
-   "participants": 6,
+   "serial_inputs": 61,
+   "draws": 60,
+   "participants": 7,
    "wins": 3,
    "winners": 2,
    "lp150": 0,
    "lp100": 1,
    "lp80": 0,
    "lp50": 2
+  },
+  {
+   "date": "2026-12-11",
+   "serial_inputs": 2,
+   "draws": 2,
+   "participants": 2,
+   "wins": 0,
+   "winners": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
   }
  ],
  "prizes": [
@@ -173,7 +185,7 @@
    "purchased": 380,
    "won": 4,
    "remaining": 376,
-   "probability": 0.042,
+   "probability": 0.076,
    "botbonnie_total": 380
   }
  ],
@@ -215,6 +227,24 @@
   }
  ],
  "entrants": [
+  {
+   "name": "馬＊＊",
+   "user": "U0033＊＊cfee",
+   "entries": 1,
+   "last_entry": "2026-12-11 15:23"
+  },
+  {
+   "name": "姵＊＊",
+   "user": "U6d93＊＊e052",
+   "entries": 17,
+   "last_entry": "2026-12-11 14:47"
+  },
+  {
+   "name": "瑞＊＊",
+   "user": "U17a2＊＊0516",
+   "entries": 1,
+   "last_entry": "2026-12-10 21:03"
+  },
   {
    "name": "朱＊＊",
    "user": "Uab16＊＊5f52",
@@ -276,12 +306,6 @@
    "last_entry": "2026-12-08 17:56"
   },
   {
-   "name": "姵＊＊",
-   "user": "U6d93＊＊e052",
-   "entries": 16,
-   "last_entry": "2026-12-04 14:00"
-  },
-  {
    "name": "N＊＊",
    "user": "U4887＊＊ba28",
    "entries": 1,
@@ -295,8 +319,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 127,
-  "eligible_people": 13,
+  "eligible_entries": 130,
+  "eligible_people": 15,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
