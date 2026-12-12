@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-11T17:38:00+08:00",
+  "snapshot_at": "2026-12-12T17:38:25+08:00",
   "total_serials": 18000,
-  "used": 130,
-  "users": 15,
-  "total_draws": 129,
-  "total_wins": 5,
-  "total_winners": 3,
-  "total_participants": 15
+  "used": 137,
+  "users": 17,
+  "total_draws": 136,
+  "total_wins": 6,
+  "total_winners": 4,
+  "total_participants": 17
  },
  "daily": [
   {
@@ -144,9 +144,21 @@
   },
   {
    "date": "2026-12-11",
-   "serial_inputs": 2,
-   "draws": 2,
-   "participants": 2,
+   "serial_inputs": 8,
+   "draws": 8,
+   "participants": 3,
+   "wins": 1,
+   "winners": 1,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 1
+  },
+  {
+   "date": "2026-12-12",
+   "serial_inputs": 1,
+   "draws": 1,
+   "participants": 1,
    "wins": 0,
    "winners": 0,
    "lp150": 0,
@@ -183,13 +195,20 @@
   {
    "prize": "LINE POINTS 50點",
    "purchased": 380,
-   "won": 4,
-   "remaining": 376,
+   "won": 5,
+   "remaining": 375,
    "probability": 0.076,
    "botbonnie_total": 380
   }
  ],
  "winners": [
+  {
+   "drawn_at": "2026-12-11 20:02",
+   "prize": "LINE POINTS 50點",
+   "name": "陳＊＊",
+   "user": "U56c6＊＊907e",
+   "phase": "活動期間"
+  },
   {
    "drawn_at": "2026-12-10 16:53",
    "prize": "LINE POINTS 50點",
@@ -227,6 +246,18 @@
   }
  ],
  "entrants": [
+  {
+   "name": "心＊＊",
+   "user": "Uf32c＊＊85fa",
+   "entries": 1,
+   "last_entry": "2026-12-12 14:58"
+  },
+  {
+   "name": "陳＊＊",
+   "user": "U56c6＊＊907e",
+   "entries": 6,
+   "last_entry": "2026-12-11 20:02"
+  },
   {
    "name": "馬＊＊",
    "user": "U0033＊＊cfee",
@@ -319,8 +350,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 130,
-  "eligible_people": 15,
+  "eligible_entries": 137,
+  "eligible_people": 17,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
