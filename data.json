@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-14T17:38:41+08:00",
+  "snapshot_at": "2026-12-15T17:39:53+08:00",
   "total_serials": 18000,
-  "used": 138,
-  "users": 18,
-  "total_draws": 137,
+  "used": 141,
+  "users": 21,
+  "total_draws": 140,
   "total_wins": 6,
   "total_winners": 4,
-  "total_participants": 18
+  "total_participants": 21
  },
  "daily": [
   {
@@ -189,6 +189,18 @@
    "lp100": 0,
    "lp80": 0,
    "lp50": 0
+  },
+  {
+   "date": "2026-12-15",
+   "serial_inputs": 3,
+   "draws": 3,
+   "participants": 3,
+   "wins": 0,
+   "winners": 0,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 0
   }
  ],
  "prizes": [
@@ -270,6 +282,24 @@
   }
  ],
  "entrants": [
+  {
+   "name": "Y＊＊",
+   "user": "U2986＊＊14b2",
+   "entries": 1,
+   "last_entry": "2026-12-15 16:09"
+  },
+  {
+   "name": "🎎＊＊",
+   "user": "U52fb＊＊c178",
+   "entries": 1,
+   "last_entry": "2026-12-15 16:08"
+  },
+  {
+   "name": "志＊＊",
+   "user": "U3624＊＊e399",
+   "entries": 1,
+   "last_entry": "2026-12-15 09:55"
+  },
   {
    "name": "E＊＊",
    "user": "Ubd87＊＊9d0a",
@@ -380,8 +410,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 138,
-  "eligible_people": 18,
+  "eligible_entries": 141,
+  "eligible_people": 21,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
