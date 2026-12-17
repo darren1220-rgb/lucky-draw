@@ -1,13 +1,13 @@
 {
  "summary": {
-  "snapshot_at": "2026-12-16T17:40:24+08:00",
+  "snapshot_at": "2026-12-17T17:39:52+08:00",
   "total_serials": 18000,
-  "used": 170,
-  "users": 40,
-  "total_draws": 169,
-  "total_wins": 11,
-  "total_winners": 9,
-  "total_participants": 40
+  "used": 177,
+  "users": 44,
+  "total_draws": 176,
+  "total_wins": 13,
+  "total_winners": 10,
+  "total_participants": 44
  },
  "daily": [
   {
@@ -204,15 +204,27 @@
   },
   {
    "date": "2026-12-16",
-   "serial_inputs": 29,
-   "draws": 29,
-   "participants": 24,
-   "wins": 5,
-   "winners": 5,
+   "serial_inputs": 31,
+   "draws": 31,
+   "participants": 26,
+   "wins": 6,
+   "winners": 6,
    "lp150": 0,
    "lp100": 0,
    "lp80": 0,
-   "lp50": 5
+   "lp50": 6
+  },
+  {
+   "date": "2026-12-17",
+   "serial_inputs": 5,
+   "draws": 5,
+   "participants": 5,
+   "wins": 1,
+   "winners": 1,
+   "lp150": 0,
+   "lp100": 0,
+   "lp80": 0,
+   "lp50": 1
   }
  ],
  "prizes": [
@@ -243,13 +255,27 @@
   {
    "prize": "LINE POINTS 50點",
    "purchased": 380,
-   "won": 10,
-   "remaining": 370,
+   "won": 12,
+   "remaining": 368,
    "probability": 0.176,
    "botbonnie_total": 380
   }
  ],
  "winners": [
+  {
+   "drawn_at": "2026-12-17 12:45",
+   "prize": "LINE POINTS 50點",
+   "name": "徐＊＊",
+   "user": "Ue48f＊＊7d95",
+   "phase": "活動期間"
+  },
+  {
+   "drawn_at": "2026-12-16 18:37",
+   "prize": "LINE POINTS 50點",
+   "name": "馬＊＊",
+   "user": "U0033＊＊cfee",
+   "phase": "活動期間"
+  },
   {
    "drawn_at": "2026-12-16 17:08",
    "prize": "LINE POINTS 50點",
@@ -330,6 +356,48 @@
  ],
  "entrants": [
   {
+   "name": "陳＊＊",
+   "user": "Ue5fd＊＊a9f9",
+   "entries": 1,
+   "last_entry": "2026-12-17 16:05"
+  },
+  {
+   "name": "不＊＊",
+   "user": "Uf34a＊＊5756",
+   "entries": 2,
+   "last_entry": "2026-12-17 15:00"
+  },
+  {
+   "name": "楊＊＊",
+   "user": "U40a7＊＊c199",
+   "entries": 1,
+   "last_entry": "2026-12-17 14:19"
+  },
+  {
+   "name": "徐＊＊",
+   "user": "Ue48f＊＊7d95",
+   "entries": 2,
+   "last_entry": "2026-12-17 12:45"
+  },
+  {
+   "name": "¥＊＊",
+   "user": "Ud982＊＊6485",
+   "entries": 1,
+   "last_entry": "2026-12-17 12:11"
+  },
+  {
+   "name": "馬＊＊",
+   "user": "U0033＊＊cfee",
+   "entries": 2,
+   "last_entry": "2026-12-16 18:36"
+  },
+  {
+   "name": "張＊＊",
+   "user": "Uc15f＊＊6557",
+   "entries": 1,
+   "last_entry": "2026-12-16 17:51"
+  },
+  {
    "name": "曉＊＊",
    "user": "U0437＊＊6ef2",
    "entries": 1,
@@ -358,18 +426,6 @@
    "user": "Ue1b7＊＊adc1",
    "entries": 1,
    "last_entry": "2026-12-16 17:07"
-  },
-  {
-   "name": "徐＊＊",
-   "user": "Ue48f＊＊7d95",
-   "entries": 1,
-   "last_entry": "2026-12-16 15:23"
-  },
-  {
-   "name": "不＊＊",
-   "user": "Uf34a＊＊5756",
-   "entries": 1,
-   "last_entry": "2026-12-16 15:06"
   },
   {
    "name": "H＊＊",
@@ -498,12 +554,6 @@
    "last_entry": "2026-12-11 20:02"
   },
   {
-   "name": "馬＊＊",
-   "user": "U0033＊＊cfee",
-   "entries": 1,
-   "last_entry": "2026-12-11 15:23"
-  },
-  {
    "name": "瑞＊＊",
    "user": "U17a2＊＊0516",
    "entries": 1,
@@ -571,8 +621,8 @@
   }
  ],
  "switch": {
-  "eligible_entries": 170,
-  "eligible_people": 40,
+  "eligible_entries": 177,
+  "eligible_people": 44,
   "pre_launch_entries": 0,
   "next_draw": "2027-01-10",
   "switch_won": 0
